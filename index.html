@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Weather App</h1>
+
+    <div class="controls">
+      <input id="cityInput" type="text" placeholder="Enter a city (e.g., London)" />
+      <button id="searchBtn">Show Weather</button>
+
+      <label class="units">
+        <input type="radio" name="units" value="metric" checked /> °C
+      </label>
+      <label class="units">
+        <input type="radio" name="units" value="imperial" /> °F
+      </label>
+    </div>
+
+    <div id="result" class="result hidden">
+      <div class="top">
+        <h2 id="location"></h2>
+        <img id="weatherIcon" alt="icon" />
+      </div>
+      <p id="description" class="muted"></p>
+      <div class="metrics">
+        <div>Temp: <span id="temp"></span></div>
+        <div>Humidity: <span id="humidity"></span>%</div>
+        <div>Wind: <span id="wind"></span> m/s</div>
+      </div>
+      <p id="note" class="muted small"></p>
+    </div>
+
+    <p id="error" class="error hidden"></p>
+
+    <footer class="credits">Made with ☕ using OpenWeather API</footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
