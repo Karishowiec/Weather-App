@@ -19,10 +19,6 @@ body{
     background:linear-gradient(180deg, var(--bg), #eef6ff);
     color:#111827;
     padding:24px;
-    background-image: url('https://wmo.int/sites/default/files/2023-12/thumbnails_5.jpg');
-    background-size: cover;
-    background-repeat: no-repeat;
-    background-position: center;
         
 }
 
